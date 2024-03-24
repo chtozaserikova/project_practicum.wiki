@@ -28,4 +28,4 @@ III. [Cписок операций проекта](#задачи-проекта)
 
 ## Задачи проекта
 
-![Ссылка на таблицу со списком операций](https://github.com/chtozaserikova/project_practicum/blob/master/operations/index.html)
+![Ссылка на таблицу со списком операций](https://chtozaserikova.github.io/project_practicum/)
